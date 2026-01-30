@@ -1,39 +1,104 @@
-# Nugas-gas-Nugas 🚀
 
-**Nugas-gas-Nugas** adalah project frontend berbasis **React** yang dibuat menggunakan **Vite**.  
-Project ini digunakan sebagai latihan / tugas pengembangan web modern.
+# gas-nugas 🚀
+
+**gas-nugas** adalah aplikasi **full-stack** berbasis **Laravel (Backend API)** dan **Frontend (React + Vite)** yang dibuat untuk tugas dan latihan pengembangan web.
 
 ---
 
 ## 🧠 Teknologi
 
-- ⚛️ React
-- ⚡ Vite
-- 🧩 JavaScript
-- 🎨 CSS
-- 📦 NPM
+- **Backend**: Laravel, PHP, Composer, MySQL
+- **Frontend**: React, Vite, JavaScript
+- **Tools**: NPM, Git
 
 ---
 
-## 🎯 Tujuan Project
+## 🚀 Instalasi & Menjalankan Project (SATU LANGKAH TERPADU)
 
-- Melatih penggunaan React
-- Memahami workflow frontend modern
-- Menjadi dasar pengembangan aplikasi web
+Ikuti langkah berikut secara berurutan.
 
----
-
-## 🚀 Instalasi & Menjalankan Project
-
-Ikuti langkah berikut untuk menjalankan project di lokal:
+### 1️⃣ Clone Repository
 
 ```bash
-# Clone repository
-git clone https://github.com/Zallxupuu/Nugas-gas-Nugas.git
-cd Nugas-gas-Nugas
+git clone https://github.com/Zallxupuu/gas-nugas.git
+cd gas-nugas
 
-# Install dependencies
+2️⃣ Install Dependencies Backend (Laravel)
+composer install
+cp .env.example .env
+php artisan key:generate
+
+
+⚠️ Konfigurasi database di file .env:
+
+DB_DATABASE=nama_database
+DB_USERNAME=root
+DB_PASSWORD=
+
+
+Lalu jalankan migrasi:
+
+php artisan migrate
+
+
+Jalankan server backend:
+
+php artisan serve
+
+
+Backend berjalan di:
+
+http://localhost:8000
+
+3️⃣ Install Dependencies Frontend
+
+Masuk ke folder frontend:
+
+cd frontend
 npm install
-
-# Jalankan development server
 npm run dev
+
+
+Frontend berjalan di:
+
+http://localhost:5173
+
+🔁 Koneksi Frontend ke Backend
+
+Pastikan frontend memanggil API:
+
+http://localhost:8000/api
+
+
+Jika perlu, sesuaikan URL API di file konfigurasi frontend (axios / fetch).
+
+📁 Struktur Project (Ringkas)
+gas-nugas/
+├── app/                # Backend Laravel
+├── database/
+├── routes/
+├── frontend/           # Frontend React + Vite
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+├── .env.example
+├── composer.json
+└── README.md
+
+🏗️ Build Production (Frontend)
+npm run build
+
+
+Output build ada di folder dist/.
+
+👤 Author
+
+Zallxupuu
+GitHub: https://github.com/Zallxupuu
+
+📜 Lisensi
+
+Belum ditentukan.
+
+
+---
