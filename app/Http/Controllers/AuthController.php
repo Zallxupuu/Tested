@@ -54,7 +54,7 @@ class AuthController extends Controller
         $token = $user->createToken('api-token')->plainTextToken;
 
         return response()->json([
-            'status'=>'success',
+            'status'=>'success', 
             'message'=>'login success',
             'data'=>[
                 'user'=>[
