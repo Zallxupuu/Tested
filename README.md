@@ -20,8 +20,8 @@ Ikuti langkah berikut secara berurutan.
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Zallxupuu/gas-nugas.git
-cd gas-nugas
+git clone https://github.com/Zallxupuu/Tested.git (NamaFolder)
+cd (NamaFolder)
 
 2️⃣ Install Dependencies Backend (Laravel)
 composer install
@@ -73,7 +73,7 @@ http://localhost:8000/api
 Jika perlu, sesuaikan URL API di file konfigurasi frontend (axios / fetch).
 
 📁 Struktur Project (Ringkas)
-gas-nugas/
+(NamaFile)/
 ├── app/                # Backend Laravel
 ├── database/
 ├── routes/
