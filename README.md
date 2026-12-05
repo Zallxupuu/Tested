@@ -1,9 +1,4 @@
 
-# gas-nugas 🚀
-
-**gas-nugas** adalah aplikasi **full-stack** berbasis **Laravel (Backend API)** dan **Frontend (React + Vite)** yang dibuat untuk tugas dan latihan pengembangan web.
-
----
 
 ## 🧠 Teknologi
 
